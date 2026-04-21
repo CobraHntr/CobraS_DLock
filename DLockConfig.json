@@ -1,0 +1,11 @@
+{
+    "app_settings": {
+        "app_status": "on",
+        "app_toast": "",
+        "maintenance_dialog": {
+            "dialog_title": "🛠️ System Maintenance",
+            "dialog_message": "We are currently upgrading our servers to enhance your experience. 🚀\n\nThe app is temporarily offline. Please check back on 10-04-26. Thank you for your patience! ✨",
+            "button_text": "Understood ✔️"
+        }
+    }
+}
